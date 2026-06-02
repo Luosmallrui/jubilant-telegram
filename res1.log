@@ -1,0 +1,13 @@
+# FAIR 5-WAY COMPARISON SUMMARY
+
+| Method                       | Best   | Final  | Worst  | AvgR | MinR | MaxR | Gini | Time   |
+|------------------------------|--------|--------|--------|------|------|------|------|--------|
+| FedAvg + MoE LoRA            | 0.8505 | 0.8430 | 0.7540 | 8.00 | 8    | 8    | 0.00 | 3968s  |
+| FedLEASE                     | 0.8310 | 0.8220 | 0.6920 | 8.00 | 8    | 8    | 0.00 | 4046s  |
+| FedAvg + Single LoRA         | 0.8565 | 0.8490 | 0.7720 | 8.00 | 8    | 8    | 0.00 | 1858s  |
+| FedLEASE-ResDR-SVD           | 0.8390 | 0.8245 | 0.7120 | 8.00 | 4    | 13   | 0.17 | 8858s  |
+| FedLEASE-ResDR-Realloc       | 0.8410 | 0.8410 | 0.7480 | 8.00 | 4    | 16   | 0.31 | 9037s  |
+
+---
+ResDR-Realloc vs ResDR-SVD (Best): +0.20%  
+ResDR-Realloc vs FedLEASE (Best): +1.00%
